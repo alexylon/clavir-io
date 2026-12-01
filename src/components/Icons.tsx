@@ -10,6 +10,25 @@ export function GitHub(props: IconProps) {
   );
 }
 
+export function Cube(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="m12 2.5 9 5v9l-9 5-9-5v-9l9-5Z" />
+      <path d="m3.5 7.5 8.5 5 8.5-5" />
+      <path d="M12 12.5V21" />
+    </svg>
+  );
+}
+
+export function Book(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
+      <path d="M2.5 4H8a4 4 0 0 1 4 4v12.5a3 3 0 0 0-3-3H2.5V4Z" />
+      <path d="M21.5 4H16a4 4 0 0 0-4 4v12.5a3 3 0 0 1 3-3h6.5V4Z" />
+    </svg>
+  );
+}
+
 const EU_BLUE = "#003399";
 const EU_GOLD = "#FFCC00";
 // The flag's 3:2 shape, in drawing units.

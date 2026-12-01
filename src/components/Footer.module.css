@@ -1,50 +1,45 @@
+/* A raised band across the whole width, below a fine line. */
 .footer {
-  padding: 2.5rem 0;
-  margin-top: 1rem;
-  font-size: 0.9rem;
-}
-
-.card {
-  padding: 1.75rem;
-  border: 1px solid var(--border);
-  border-radius: 10px;
+  margin-top: 2.5rem;
+  padding: 1.75rem 0 2.25rem;
+  border-top: 1px solid var(--border);
   background: var(--bg-raised);
+  font-size: 0.9rem;
 }
 
 .top,
 .bottom {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   gap: 2rem;
 }
 
-.top {
-  align-items: flex-start;
-}
-
 .bottom {
-  align-items: center;
-  margin-top: 2rem;
-  padding-top: 2rem;
+  margin-top: 1.75rem;
+  padding-top: 1.75rem;
   border-top: 1px solid var(--border);
 }
 
-.identity {
-  display: grid;
-  gap: 0.75rem;
-  justify-items: start;
-}
-
+/* The app's icon beside the name and tagline, as tall as both together. */
 .brand {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 0.7rem;
+  gap: 1.1rem;
 }
 
 .brandMark {
   display: block;
-  width: 38px;
-  height: 38px;
+  flex: none;
+  /* the name's line, the gap and the tagline's line */
+  width: calc(1.75rem + 0.35rem + 1.6em);
+  height: calc(1.75rem + 0.35rem + 1.6em);
+}
+
+.identity {
+  display: grid;
+  gap: 0.35rem;
+  justify-items: start;
 }
 
 .brandText {
@@ -76,18 +71,18 @@
 .madeIn {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
+  gap: 0.8rem;
 }
 
 .links {
   display: flex;
-  gap: 1.25rem;
+  gap: 2.25rem;
 }
 
 .links a {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.6rem;
   color: var(--text-muted);
   transition: color 0.15s ease;
 }
@@ -97,16 +92,17 @@
 }
 
 @media (max-width: 1040px) {
-  .card {
-    padding: 1.5rem 1.25rem;
-  }
-
   .top,
   .bottom {
     flex-direction: column;
-    align-items: center;
     text-align: center;
-    gap: 1.25rem;
+    gap: 1.5rem;
+  }
+
+  .brand {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.9rem;
   }
 
   .identity {
@@ -116,5 +112,6 @@
   .links {
     justify-content: center;
     flex-wrap: wrap;
+    gap: 1rem 1.75rem;
   }
 }
