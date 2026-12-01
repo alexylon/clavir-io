@@ -1,22 +1,82 @@
 .footer {
-  padding: 2rem 0;
-  border-top: 1px solid var(--border);
-  margin-top: 3rem;
+  padding: 2.5rem 0;
+  margin-top: 1rem;
+  font-size: 0.9rem;
 }
 
-.inner {
+.card {
+  padding: 1.75rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-raised);
+}
+
+.top,
+.bottom {
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  font-size: 0.85rem;
+  gap: 2rem;
+}
+
+.top {
+  align-items: flex-start;
+}
+
+.bottom {
+  align-items: center;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.identity {
+  display: grid;
+  gap: 0.75rem;
+  justify-items: start;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.brandMark {
+  display: block;
+  width: 38px;
+  height: 38px;
+}
+
+.brandText {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.tagline,
+.madeIn {
   color: var(--text-muted);
 }
 
-.flag {
-  height: 1em;
-  width: auto;
-  vertical-align: -0.14em;
-  border-radius: 2px;
+.legal {
+  color: var(--text-muted);
+  color: color-mix(in srgb, var(--text-muted), var(--bg) 25%);
+}
+
+.legal a {
+  color: inherit;
+  transition: color 0.15s ease;
+}
+
+.legal a:hover {
+  color: var(--accent);
+}
+
+.madeIn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
 }
 
 .links {
@@ -25,7 +85,11 @@
 }
 
 .links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   color: var(--text-muted);
+  transition: color 0.15s ease;
 }
 
 .links a:hover {
@@ -33,9 +97,24 @@
 }
 
 @media (max-width: 1040px) {
-  .inner {
+  .card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .top,
+  .bottom {
     flex-direction: column;
-    gap: 0.75rem;
+    align-items: center;
     text-align: center;
+    gap: 1.25rem;
+  }
+
+  .identity {
+    justify-items: center;
+  }
+
+  .links {
+    justify-content: center;
+    flex-wrap: wrap;
   }
 }
