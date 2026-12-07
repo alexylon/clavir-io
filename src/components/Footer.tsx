@@ -1,5 +1,5 @@
 import styles from "./Footer.module.css";
-import { Book, Cube, EuFlag, GitHub } from "./Icons";
+import { Book, Cube, EuFlag, Gear, GitHub } from "./Icons";
 
 export default function Footer() {
   return (
@@ -52,6 +52,20 @@ export default function Footer() {
         </div>
 
         <div className={styles.bottom}>
+          <p className={styles.family}>
+            <Gear width={22} height={22} />
+            <span>
+              One of the{" "}
+              <a
+                href="https://gearlets.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Gearlets
+              </a>{" "}
+              apps
+            </span>
+          </p>
           <p className={styles.legal}>
             © {__BUILD_YEAR__}{" "}
             <a

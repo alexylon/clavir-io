@@ -15,10 +15,22 @@
   gap: 2rem;
 }
 
+/* Gearlets at the start, the copyright in the exact middle, Made in EU at the end. */
 .bottom {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  justify-items: center;
   margin-top: 1.75rem;
   padding-top: 1.75rem;
   border-top: 1px solid var(--border);
+}
+
+.bottom .family {
+  justify-self: start;
+}
+
+.bottom .madeIn {
+  justify-self: end;
 }
 
 /* The app's icon beside the name and tagline, as tall as both together. */
@@ -114,4 +126,33 @@
     flex-wrap: wrap;
     gap: 1rem 1.75rem;
   }
+
+  /* The three parts one under the other, centred. */
+  .bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom .family,
+  .bottom .madeIn {
+    justify-self: center;
+  }
+}
+
+/* The part that links to gearlets.com: Gearlets' gear and name in the accent colour. */
+.family {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: var(--text-muted);
+  color: color-mix(in srgb, var(--text-muted), var(--bg) 25%);
+}
+
+.family svg {
+  flex: none;
+  color: var(--accent);
+}
+
+/* Green at rest, like clavirio's links in text, so on hover it takes their underline. */
+.family a:hover {
+  text-decoration: underline;
 }
