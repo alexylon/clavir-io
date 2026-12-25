@@ -76,6 +76,15 @@ export default function Footer() {
               Alexander Alexandrov
             </a>{" "}
             · Apache License 2.0
+            <br />
+            This site uses cookie-free{" "}
+            <a
+              href="https://www.cloudflare.com/web-analytics/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Cloudflare Web Analytics
+            </a>
           </p>
           <p className={styles.madeIn}>
             <EuFlag height={22} />
