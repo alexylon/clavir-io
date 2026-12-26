@@ -63,6 +63,15 @@
       <p>Install with: <code>cargo install clavirio</code></p>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>
-    <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5951267fcfc44d82abb6c62a83cff7bc"}'></script><!-- End Cloudflare Web Analytics -->
+    <!-- Cloudflare Web Analytics. It loads only at the public address, so visits to local and preview copies are not counted. -->
+    <script>
+      if (location.hostname === 'clavir.io') {
+        const script = document.createElement('script')
+        script.type = 'module'
+        script.src = 'https://static.cloudflareinsights.com/beacon.min.js'
+        script.dataset.cfBeacon = '{"token": "5951267fcfc44d82abb6c62a83cff7bc"}'
+        document.body.append(script)
+      }
+    </script>
   </body>
 </html>
