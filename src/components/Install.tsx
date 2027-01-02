@@ -53,7 +53,7 @@ sudo mv clavirio /usr/local/bin/
               <strong>Linux:</strong> The binary is for x86_64 and runs on Debian 12, Ubuntu 22.04 and newer.
             </p>
             <p className={styles.cardHint}>
-              <strong>macOS:</strong> On first run, macOS may block the binary. Go to System Settings &rarr; Privacy &amp; Security and click <em>Allow Anyway</em>.
+              <strong>macOS:</strong> The binary is universal, for Intel and Apple Silicon, and notarized by Apple.
             </p>
           </div>
           <div className={styles.card}>
